@@ -1,0 +1,11 @@
+# Workflow: new-feature
+
+**Objetivo:** planejar, implementar e validar uma nova funcionalidade ou integração modular respeitando a arquitetura detectada no projeto.
+**Skills (sob demanda):** `briefing-strategy`, `quality-assurance`; para UI/frontend: `frontend-implementation`, `accessibility-ux`, `performance-engineering` (e `frontend-design`, `motion-design` ou `seo-engineering` somente quando houver UI nova, animação ou impacto em rotas/indexação); para backend/dados/auth/APIs: `backend-architecture` e `application-security`.
+**Sequência:**
+1. **Escopo e Compatibilidade:** inspecionar o projeto (`package.json`, estrutura, scripts). Se for WEB TEMPLATE, verificar `PROJECT_STATUS.md` e `docs/architecture/FEATURE_COMPATIBILITY_MATRIX.md`; se for projeto independente/existente, preservar integralmente a arquitetura e stack locais. Consultar `AI_CAPABILITY_REGISTRY.md` e `OPERATIONAL_ENVIRONMENT_GUIDE.md` (pre-flight).
+2. **Compreensão e Documentação (Sob Demanda):** mapear símbolos/dependências via `Select-String` (prioritário no Windows; `rg` só se disponível no PATH), `read_file` e verificação nativa de tipos (sem recomendar `Serena MCP` enquanto desabilitada) e consultar **`Context7` MCP** (`context7`) para documentação oficial atualizada de APIs/bibliotecas.
+3. **UI e Ativos (Opcional):** se envolver UI nova e `21st` estiver autenticado no pre-flight, pesquisar referências adaptando aos tokens locais (fallback: design local); avaliar mídia via **Higgsfield** apenas considerando os 3 estados do Registry e com autorização explícita de créditos.
+4. **Implementação:** seguir os padrões reais da stack detectada (Server Components e perfil `Static Export`/`Runtime` apenas quando no WEB TEMPLATE), respeitar `prefers-reduced-motion` quando houver UI e manter PII fora de analytics.
+5. **Validação e QA:** detectar e executar os scripts reais do projeto (`lint`, `typecheck`, build aplicável, testes server-side/unitários/integração e, quando houver UI, Playwright CLI + `axe-core`; comandos `build:static`, `test:e2e`, `audit:accessibility` aplicam-se apenas ao WEB TEMPLATE), observando protocolo `EACCES 127.0.0.1` e registrando `Resource Usage Log`.
+**Conclusão:** funcionalidade entregue sem quebrar contratos existentes, com testes reais aprovados e decisões registradas.

@@ -1,0 +1,90 @@
+{
+  "passName": "pass-2",
+  "timestamp": "2026-12-07T15:12:32.922Z",
+  "viewports": [
+    {
+      "width": 320,
+      "height": 640,
+      "innerWidth": 320,
+      "scrollWidth": 320,
+      "horizontalOverflowPx": 0,
+      "headerHeight": 61,
+      "h1Top": 208,
+      "h1FontSize": "28px",
+      "ctaVisibleInFold": true,
+      "ctaHeight": 51,
+      "diagramLoaded": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "innerWidth": 390,
+      "scrollWidth": 390,
+      "horizontalOverflowPx": 0,
+      "headerHeight": 61,
+      "h1Top": 188,
+      "h1FontSize": "28px",
+      "ctaVisibleInFold": true,
+      "ctaHeight": 51,
+      "diagramLoaded": true
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "innerWidth": 768,
+      "scrollWidth": 768,
+      "horizontalOverflowPx": 0,
+      "headerHeight": 73,
+      "h1Top": 182,
+      "h1FontSize": "32px",
+      "ctaVisibleInFold": true,
+      "ctaHeight": 51,
+      "diagramLoaded": true
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "innerWidth": 1024,
+      "scrollWidth": 1024,
+      "horizontalOverflowPx": 0,
+      "headerHeight": 73,
+      "h1Top": 195,
+      "h1FontSize": "41.984px",
+      "ctaVisibleInFold": true,
+      "ctaHeight": 51,
+      "diagramLoaded": true
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "innerWidth": 1440,
+      "scrollWidth": 1440,
+      "horizontalOverflowPx": 0,
+      "headerHeight": 73,
+      "h1Top": 226,
+      "h1FontSize": "53.6px",
+      "ctaVisibleInFold": true,
+      "ctaHeight": 51,
+      "diagramLoaded": true
+    }
+  ],
+  "interactions": {
+    "mobileMenuExpanded": true,
+    "mobileMenuClosedOnEscape": true,
+    "formRejectsEmptyWithAriaInvalid": true,
+    "formSubmitsLocally": true
+  },
+  "axe": {
+    "w1440": {
+      "violationCount": 0,
+      "violations": []
+    },
+    "w390": {
+      "violationCount": 0,
+      "violations": []
+    }
+  },
+  "consoleErrors": [],
+  "pageErrors": [],
+  "failedRequests": []
+}

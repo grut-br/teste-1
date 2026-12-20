@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 380" role="img" aria-labelledby="diagram-title diagram-desc">
+  <title id="diagram-title">Esquema de inspeção térmica instrumentada VERDANTIA</title>
+  <desc id="diagram-desc">Diagrama técnico ilustrativo de monitoramento térmico entre central de água gelada, distribuição VRF e salas críticas com pontos de medição de temperatura, pressão e conformidade PMOC.</desc>
+
+  <defs>
+    <pattern id="tech-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#233B40" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <rect width="540" height="380" rx="6" fill="#122023" />
+  <rect x="16" y="16" width="508" height="348" rx="4" fill="url(#tech-grid)" stroke="#2A454A" stroke-width="1" />
+
+  <!-- Top schematic header -->
+  <text x="32" y="42" fill="#C2D0D2" font-family="ui-monospace, Consolas, monospace" font-size="11" letter-spacing="1.2">
+    ESQUEMA ILUSTRATIVO // MALHA HVAC · VRF · CHILLER
+  </text>
+  <line x1="32" y1="54" x2="508" y2="54" stroke="#2A454A" stroke-width="1" />
+
+  <!-- Primary flow pipes -->
+  <path d="M 164 120 L 222 120 L 222 190 L 278 190" fill="none" stroke="#3B7A6F" stroke-width="3" />
+  <path d="M 222 120 L 278 120" fill="none" stroke="#B84A27" stroke-width="2.5" stroke-dasharray="6 4" />
+  <path d="M 222 190 L 222 264 L 278 264" fill="none" stroke="#3B7A6F" stroke-width="3" />
+  <path d="M 480 112 L 496 112 L 496 264 L 480 264" fill="none" stroke="#4D666B" stroke-width="1.5" stroke-dasharray="4 4" />
+
+  <!-- Node 1: Central Térmica -->
+  <g transform="translate(32, 76)">
+    <rect width="132" height="90" rx="4" fill="#1A2D31" stroke="#3C5B61" stroke-width="1.5" />
+    <circle cx="18" cy="20" r="4" fill="#E06C47" />
+    <text x="30" y="23" fill="#F4F1EA" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="700">
+      CENTRAL
+    </text>
+    <text x="14" y="46" fill="#F4F1EA" font-family="system-ui, sans-serif" font-size="13" font-weight="600">
+      Chiller / VRF
+    </text>
+    <text x="14" y="64" fill="#C2D0D2" font-family="system-ui, sans-serif" font-size="11">
+      Leitura de carga
+    </text>
+    <text x="14" y="79" fill="#C2D0D2" font-family="system-ui, sans-serif" font-size="11">
+      e delta térmico
+    </text>
+  </g>
+
+  <!-- Node 2: Sensor / Manifold point -->
+  <g transform="translate(190, 160)">
+    <circle cx="32" cy="30" r="16" fill="#122023" stroke="#E06C47" stroke-width="2" />
+    <circle cx="32" cy="30" r="5" fill="#E06C47" />
+  </g>
+
+  <!-- Zone A: Clínica / Salas Críticas -->
+  <g transform="translate(278, 76)">
+    <rect width="202" height="70" rx="4" fill="#1A2D31" stroke="#3B7A6F" stroke-width="1.5" />
+    <text x="14" y="21" fill="#8CD4C5" font-family="ui-monospace, Consolas, monospace" font-size="10">
+      ZONA A · AMBIENTE CRÍTICO
+    </text>
+    <text x="14" y="41" fill="#F4F1EA" font-family="system-ui, sans-serif" font-size="13" font-weight="600">
+      Clínicas e Laboratórios
+    </text>
+    <text x="14" y="57" fill="#C2D0D2" font-family="system-ui, sans-serif" font-size="11">
+      Estabilidade térmica + PMOC
+    </text>
+  </g>
+
+  <!-- Zone B: Escritórios / Áreas Administrativas -->
+  <g transform="translate(278, 156)">
+    <rect width="202" height="68" rx="4" fill="#1A2D31" stroke="#3C5B61" stroke-width="1.5" />
+    <text x="14" y="21" fill="#C2D0D2" font-family="ui-monospace, Consolas, monospace" font-size="10">
+      ZONA B · CARGA VARIÁVEL
+    </text>
+    <text x="14" y="40" fill="#F4F1EA" font-family="system-ui, sans-serif" font-size="13" font-weight="600">
+      Setores Administrativos
+    </text>
+    <text x="14" y="56" fill="#C2D0D2" font-family="system-ui, sans-serif" font-size="11">
+      Balanceamento de vazão e uso
+    </text>
+  </g>
+
+  <!-- Zone C: Plano de Retrofit -->
+  <g transform="translate(278, 234)">
+    <rect width="202" height="68" rx="4" fill="#1A2D31" stroke="#E06C47" stroke-width="1.5" />
+    <text x="14" y="21" fill="#F3A68D" font-family="ui-monospace, Consolas, monospace" font-size="10">
+      ZONA C · OTIMIZAÇÃO
+    </text>
+    <text x="14" y="40" fill="#F4F1EA" font-family="system-ui, sans-serif" font-size="13" font-weight="600">
+      Retrofit Programado
+    </text>
+    <text x="14" y="56" fill="#C2D0D2" font-family="system-ui, sans-serif" font-size="11">
+      Intervenção em janelas seguras
+    </text>
+  </g>
+
+  <!-- Bottom technical legend -->
+  <line x1="32" y1="318" x2="508" y2="318" stroke="#2A454A" stroke-width="1" />
+  <rect x="32" y="331" width="10" height="10" rx="2" fill="#E06C47" />
+  <text x="48" y="340" fill="#C2D0D2" font-family="system-ui, sans-serif" font-size="11">
+    Ponto de diagnóstico instrumentado
+  </text>
+  <rect x="278" y="331" width="10" height="10" rx="2" fill="#3B7A6F" />
+  <text x="294" y="340" fill="#C2D0D2" font-family="system-ui, sans-serif" font-size="11">
+    Fluxo balanceado sem parada
+  </text>
+</svg>

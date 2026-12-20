@@ -1,0 +1,58 @@
+{
+  "$schema": "https://repomix.com/schemas/latest/schema.json",
+  "output": {
+    "filePath": ".ai-workspace/reports/repomix-context.xml",
+    "style": "xml",
+    "removeComments": false,
+    "removeEmptyLines": true,
+    "topFilesLength": 10,
+    "showLineNumbers": true
+  },
+  "include": [
+    "src/**/*",
+    "docs/**/*",
+    ".agents/**/*"
+  ],
+  "ignore": {
+    "useGitignore": true,
+    "useDefaultPatterns": true,
+    "customPatterns": [
+      ".env",
+      ".env.*",
+      "!.env.example",
+      "**/.env",
+      "**/.env.*",
+      "!**/.env.example",
+      "**/*.pem",
+      "**/*.key",
+      "**/*.cert",
+      "**/*.p12",
+      "**/*.pfx",
+      "**/*.jks",
+      "**/*.keystore",
+      "**/id_rsa*",
+      "**/id_ed25519*",
+      "**/*.kdbx",
+      "**/credentials*.json",
+      "**/service-account*.json",
+      "**/.npmrc",
+      "**/*.sqlite*",
+      "**/*.db",
+      "**/*.bak",
+      ".agents/skills/higgsfield-*/references/**",
+      "node_modules/**",
+      ".next/**",
+      "out/**",
+      "dist/**",
+      "coverage/**",
+      ".lighthouseci/**",
+      "playwright-report/**",
+      "test-results/**",
+      "package-lock.json",
+      "tsconfig.tsbuildinfo"
+    ]
+  },
+  "security": {
+    "enableSecurityCheck": true
+  }
+}

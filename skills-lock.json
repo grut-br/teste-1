@@ -1,0 +1,140 @@
+{
+  "version": 2,
+  "skills": {
+    "higgsfield-brandkit": {
+      "source": "higgsfield-ai/skills",
+      "sourceType": "github",
+      "skillPath": "higgsfield-brandkit/SKILL.md",
+      "computedHash": "e7647cd6f6e20426eeafc11b737c0ff4bbcc33776efc29131b2e728500845c33",
+      "installMode": "copy"
+    },
+    "higgsfield-faceless-video": {
+      "source": "higgsfield-ai/skills",
+      "sourceType": "github",
+      "skillPath": "higgsfield-faceless-video/SKILL.md",
+      "computedHash": "95c4288e64c35e561f8bf6afea57ff52289b8da4c71a519144d9de8a4e2fa125",
+      "installMode": "copy"
+    },
+    "higgsfield-generate": {
+      "source": "higgsfield-ai/skills",
+      "sourceType": "github",
+      "skillPath": "higgsfield-generate/SKILL.md",
+      "computedHash": "20fb9cdafbea6900609e4a7f5e0091ed439ba65131dd59b915ff8202a008ca57",
+      "installMode": "copy"
+    },
+    "higgsfield-marketplace-cards": {
+      "source": "higgsfield-ai/skills",
+      "sourceType": "github",
+      "skillPath": "higgsfield-marketplace-cards/SKILL.md",
+      "computedHash": "dc920d81d0842e0f5dfb0c22ab3b96b16fb75ae62d33b1b8a3a9529d48d2af6f",
+      "installMode": "copy"
+    },
+    "higgsfield-product-photoshoot": {
+      "source": "higgsfield-ai/skills",
+      "sourceType": "github",
+      "skillPath": "higgsfield-product-photoshoot/SKILL.md",
+      "computedHash": "cd9bf8f795be535a96852b6d5c5207ddf7238fe4ada06bb226086cac721f741a",
+      "installMode": "copy"
+    },
+    "higgsfield-soul-id": {
+      "source": "higgsfield-ai/skills",
+      "sourceType": "github",
+      "skillPath": "higgsfield-soul-id/SKILL.md",
+      "computedHash": "be1abb8875552d0e8a2aa2fb4ac9fd6a3edf55aab55ab4ceb65b611ef037ddf4",
+      "installMode": "copy"
+    },
+    "higgsfield-video-explainer": {
+      "source": "higgsfield-ai/skills",
+      "sourceType": "github",
+      "skillPath": "higgsfield-video-explainer/SKILL.md",
+      "computedHash": "22e3132222b7120768530d85d1513bf678be59677f9363a5177adbbe323a518",
+      "installMode": "copy"
+    },
+    "higgsfield-websites": {
+      "source": "higgsfield-ai/skills",
+      "sourceType": "github",
+      "skillPath": "higgsfield-websites/SKILL.md",
+      "computedHash": "03f247a262133675f6a573fb6c66f1be8950f4addde18c5fa3499c39dd32ea64",
+      "installMode": "copy"
+    },
+    "higgsfield-youtube-thumbnail": {
+      "source": "higgsfield-ai/skills",
+      "sourceType": "github",
+      "skillPath": "higgsfield-youtube-thumbnail/SKILL.md",
+      "computedHash": "e95fdabc5eb58b61ef75cc844ccde91e0162082a907d5164d260ba201cab2b71",
+      "installMode": "copy"
+    },
+    "21st-ai": {
+      "source": "21st-dev/skills (local verified)",
+      "sourceType": "local",
+      "skillPath": "21st-ai/SKILL.md",
+      "computedHash": "452dd3ac5013d5056a46ae761daa605e36a63d5616ebbe0f690b01c0945c26f6",
+      "installMode": "copy",
+      "hashMethod": "sha256-skill-md",
+      "verifiedAt": "2026-12-19"
+    },
+    "21st-cli-use": {
+      "source": "21st-dev/skills (local verified)",
+      "sourceType": "local",
+      "skillPath": "21st-cli-use/SKILL.md",
+      "computedHash": "c0e8e8199aa58a46dc1ff0d8795f2ff8908f638e7f3ad461338342d564fd4cbc",
+      "installMode": "copy",
+      "hashMethod": "sha256-skill-md",
+      "verifiedAt": "2026-12-19"
+    },
+    "21st-design-sync": {
+      "source": "21st-dev/skills (local verified)",
+      "sourceType": "local",
+      "skillPath": "21st-design-sync/SKILL.md",
+      "computedHash": "af65ff0269c8f8015fe86535e231f26eb93048a8758777700104430f67c15e3b",
+      "installMode": "copy",
+      "hashMethod": "sha256-skill-md",
+      "verifiedAt": "2026-12-19"
+    },
+    "21st-registry": {
+      "source": "21st-dev/skills (local verified)",
+      "sourceType": "local",
+      "skillPath": "21st-registry/SKILL.md",
+      "computedHash": "de15c1f2aa29299e486212a69109c5c52fb9f6975e0c4100a03a6b76f24dcec6",
+      "installMode": "copy",
+      "hashMethod": "sha256-skill-md",
+      "verifiedAt": "2026-12-19"
+    },
+    "21st-ui-build": {
+      "source": "21st-dev/skills (local verified)",
+      "sourceType": "local",
+      "skillPath": "21st-ui-build/SKILL.md",
+      "computedHash": "74a28531648ff6c09982ac7e22e62ce16ad349f647a2889d0a755e149f22bbdc",
+      "installMode": "copy",
+      "hashMethod": "sha256-skill-md",
+      "verifiedAt": "2026-12-19"
+    },
+    "21st-ui-explore": {
+      "source": "21st-dev/skills (local verified)",
+      "sourceType": "local",
+      "skillPath": "21st-ui-explore/SKILL.md",
+      "computedHash": "bc423ad587780af39c2f01ddfc92f1c5aeaa90b1ff9e5132e3c7323e69a3a71b",
+      "installMode": "copy",
+      "hashMethod": "sha256-skill-md",
+      "verifiedAt": "2026-12-19"
+    },
+    "21st-ui-review": {
+      "source": "21st-dev/skills (local verified)",
+      "sourceType": "local",
+      "skillPath": "21st-ui-review/SKILL.md",
+      "computedHash": "dabda6ac4dd03800a83f6a9ab67b2bcf1424a39b231b2a54b888d32c1f83774f",
+      "installMode": "copy",
+      "hashMethod": "sha256-skill-md",
+      "verifiedAt": "2026-12-19"
+    },
+    "21st-video": {
+      "source": "21st-dev/skills (local verified)",
+      "sourceType": "local",
+      "skillPath": "21st-video/SKILL.md",
+      "computedHash": "d1b4cfae1216bc7b80cdc56fc0361ad78e3937e1c03b9eb8d125d457aee4be39",
+      "installMode": "copy",
+      "hashMethod": "sha256-skill-md",
+      "verifiedAt": "2026-12-19"
+    }
+  }
+}

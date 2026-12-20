@@ -1,0 +1,768 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="theme-color" content="#0A0A0A" />
+    <meta name="color-scheme" content="dark" />
+    <title>Aulão gratuito · 11 de dezembro · Plano de 21 dias para seu primeiro Low Ticket</title>
+    <meta
+      name="description"
+      content="Recriação demonstrativa isolada (Agent Framework V2.2) inspirada na página de referência sobre o aulão gratuito de 11 de dezembro. Formulários operam exclusivamente em modo local."
+    />
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+    <link rel="preload" href="assets/fonts/anton-400-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="assets/fonts/montserrat-var-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#conteudo-principal">Pular para o conteúdo principal</a>
+
+    <!-- Atmosfera de fundo (constelação sutil + vinheta + progresso de scroll) -->
+    <canvas id="constellation-canvas" class="bg-canvas" aria-hidden="true"></canvas>
+    <div class="bg-vignette" aria-hidden="true"></div>
+    <div id="scroll-progress" class="scroll-progress" aria-hidden="true"></div>
+
+    <!-- Barra superior sticky -->
+    <div class="topbar" role="banner">
+      <div class="topbar__inner">
+        <span class="topbar__dot" aria-hidden="true"></span>
+        <span>11 DE DEZEMBRO • AO VIVO E GRATUITO</span>
+        <span class="topbar__demo-tag">DEMO V2.2</span>
+      </div>
+    </div>
+
+    <!-- Toast ilustrativo dispensável (baseado no elemento flutuante da referência) -->
+    <aside
+      id="ref-toast"
+      class="ref-toast"
+      aria-label="Aviso ilustrativo baseado na página de referência"
+      hidden
+    >
+      <div class="ref-toast__icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M12 2L2 7l10 5 10-5-10-5z" />
+          <path d="M2 17l10 5 10-5" />
+          <path d="M2 12l10 5 10-5" />
+        </svg>
+      </div>
+      <div class="ref-toast__body">
+        <p class="ref-toast__title">Exemplo visual da referência <span class="ref-toast__time">ilustrativo</span></p>
+        <p class="ref-toast__desc">Venda aprovada no Pix · Comissão exibida na referência</p>
+      </div>
+      <button
+        type="button"
+        id="ref-toast-close"
+        class="ref-toast__close"
+        aria-label="Fechar aviso ilustrativo"
+      >
+        <span aria-hidden="true">&times;</span>
+      </button>
+    </aside>
+
+    <main id="conteudo-principal">
+      <!-- 1. HERO -->
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="container hero__grid">
+          <div class="hero__content">
+            <p class="badge-pill">AULÃO AO VIVO E GRATUITO</p>
+
+            <h1 id="hero-title" class="hero__title">
+              <span class="hero__title-line">O ÚLTIMO PLANO QUE VOCÊ</span>
+              <span class="hero__title-line">PRECISA</span>
+              <span class="hero__highlight">ANTES DE COMEÇAR 2027.</span>
+            </h1>
+
+            <p class="hero__subtitle">
+              Eu vou te entregar um <strong>plano de 21 dias</strong> para sair do
+              absoluto zero, criar seu primeiro Low Ticket e buscar seus
+              primeiros <strong>R$ 1.000 por dia</strong> no digital.
+            </p>
+
+            <div class="form-card" id="form-hero-wrap">
+              <p class="demo-banner">
+                <span class="demo-banner__dot" aria-hidden="true"></span>
+                Modo demonstrativo local — nenhum dado é enviado
+              </p>
+
+              <form class="lead-form" id="form-hero" data-form-label="hero" novalidate>
+                <div class="field">
+                  <label for="hero-nome">SEU PRIMEIRO NOME</label>
+                  <input
+                    id="hero-nome"
+                    name="nome"
+                    type="text"
+                    autocomplete="given-name"
+                    placeholder="Seu primeiro nome"
+                    aria-describedby="hero-nome-error"
+                    required
+                  />
+                  <span id="hero-nome-error" class="field__error" role="alert"></span>
+                </div>
+
+                <div class="field">
+                  <label for="hero-email">SEU MELHOR E-MAIL</label>
+                  <input
+                    id="hero-email"
+                    name="email"
+                    type="email"
+                    autocomplete="email"
+                    placeholder="Seu melhor e-mail"
+                    aria-describedby="hero-email-error"
+                    required
+                  />
+                  <span id="hero-email-error" class="field__error" role="alert"></span>
+                </div>
+
+                <div class="field">
+                  <label for="hero-whatsapp">SEU WHATSAPP</label>
+                  <div class="phone-row">
+                    <div class="ddi-wrap">
+                      <select
+                        id="hero-ddi"
+                        name="ddi"
+                        aria-label="Código do país (DDI)"
+                      ></select>
+                    </div>
+                    <input
+                      id="hero-whatsapp"
+                      name="whatsapp"
+                      type="tel"
+                      inputmode="tel"
+                      autocomplete="tel-national"
+                      placeholder="(11) 99999-9999"
+                      aria-describedby="hero-whatsapp-error"
+                      required
+                    />
+                  </div>
+                  <span id="hero-whatsapp-error" class="field__error" role="alert"></span>
+                </div>
+
+                <div class="form-alert" id="hero-form-alert" role="alert" hidden></div>
+
+                <button type="submit" class="btn-cta">
+                  <span class="btn-cta__label">QUERO MEU PLANO DE 21 DIAS</span>
+                  <span class="btn-cta__arrow" aria-hidden="true">→</span>
+                  <span class="btn-cta__spinner" aria-hidden="true"></span>
+                </button>
+
+                <p class="form-microcopy">
+                  <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <rect x="4" y="11" width="16" height="10" rx="2" />
+                    <path d="M8 11V7a4 4 0 0 1 8 0v4" />
+                  </svg>
+                  <span>Inscrição <strong>100% gratuita</strong> · Simulação local</span>
+                </p>
+              </form>
+
+              <div class="form-success" id="hero-success" role="status" aria-live="polite" tabindex="-1" hidden>
+                <div class="form-success__icon" aria-hidden="true">✓</div>
+                <h2 class="form-success__title">Inscrição confirmada!</h2>
+                <p class="form-success__text" data-success-summary>
+                  Simulação concluída com sucesso.
+                </p>
+                <p class="form-success__note">
+                  Fluxo demonstrativo local: nenhum dado foi enviado para CRM, e-mail ou WhatsApp externo.
+                </p>
+                <button type="button" class="btn-reset" data-reset-form="form-hero">
+                  Testar nova simulação
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero__media">
+            <div class="hero__spotlight" aria-hidden="true"></div>
+            <img
+              src="assets/img/hero-speaker.jpg"
+              alt="Retrato editorial ilustrativo de jovem palestrante segurando microfone sob luz laranja em fundo escuro"
+              width="768"
+              height="1024"
+              class="hero__portrait"
+              fetchpriority="high"
+            />
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. DUAS FAIXAS DE TEXTO ANIMADAS (MARQUEES CRUZADOS) -->
+      <section class="marquees" aria-label="Destaques do evento">
+        <div class="marquee-ribbon marquee-ribbon--white" aria-hidden="true">
+          <div class="marquee-track marquee-track--left">
+            <span>AO VIVO</span><b>×</b><span>100% GRATUITO</span><b>×</b><span>11 DE DEZEMBRO</span><b>×</b><span>PLANO DE 21 DIAS</span><b>×</b>
+            <span>AO VIVO</span><b>×</b><span>100% GRATUITO</span><b>×</b><span>11 DE DEZEMBRO</span><b>×</b><span>PLANO DE 21 DIAS</span><b>×</b>
+            <span>AO VIVO</span><b>×</b><span>100% GRATUITO</span><b>×</b><span>11 DE DEZEMBRO</span><b>×</b><span>PLANO DE 21 DIAS</span><b>×</b>
+            <span>AO VIVO</span><b>×</b><span>100% GRATUITO</span><b>×</b><span>11 DE DEZEMBRO</span><b>×</b><span>PLANO DE 21 DIAS</span><b>×</b>
+          </div>
+        </div>
+        <div class="marquee-ribbon marquee-ribbon--orange" aria-hidden="true">
+          <div class="marquee-track marquee-track--right">
+            <span>SEU PRIMEIRO LOW TICKET</span><b>×</b><span>R$ 1.000 POR DIA</span><b>×</b><span>DO ABSOLUTO ZERO</span><b>×</b>
+            <span>SEU PRIMEIRO LOW TICKET</span><b>×</b><span>R$ 1.000 POR DIA</span><b>×</b><span>DO ABSOLUTO ZERO</span><b>×</b>
+            <span>SEU PRIMEIRO LOW TICKET</span><b>×</b><span>R$ 1.000 POR DIA</span><b>×</b><span>DO ABSOLUTO ZERO</span><b>×</b>
+            <span>SEU PRIMEIRO LOW TICKET</span><b>×</b><span>R$ 1.000 POR DIA</span><b>×</b><span>DO ABSOLUTO ZERO</span><b>×</b>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. NARRATIVA SOBRE O PROBLEMA -->
+      <section class="problem" aria-labelledby="problem-title">
+        <div class="problem__watermark" aria-hidden="true">2027</div>
+        <div class="container container--narrow">
+          <h2 id="problem-title" class="section-title section-title--left reveal">
+            QUANTAS VEZES VOCÊ PROMETEU QUE ESSE SERIA <span class="text-accent">O SEU ANO?</span>
+          </h2>
+
+          <div class="problem__copy reveal">
+            <p>
+              Você assistiu aulas. Salvou vídeos. Conheceu estratégias. Talvez até
+              tenha tentado vender alguma coisa no digital.
+            </p>
+            <p>
+              Mas, quando olha para trás, percebe que poderia estar muito mais longe.
+            </p>
+            <p class="problem__emphasis">
+              O problema não é a falta de informação.<br />
+              É a falta de <span class="text-accent">um plano claro de execução.</span>
+            </p>
+            <p>
+              E você não precisa esperar janeiro para começar a mudar isso.
+            </p>
+            <p class="problem__emphasis">
+              No dia <span class="text-accent">11 de dezembro</span>, eu vou te mostrar por onde começar.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. AS QUATRO ETAPAS DA AULA -->
+      <section class="stages" aria-labelledby="stages-title">
+        <div class="container container--narrow">
+          <header class="stages__header reveal">
+            <h2 id="stages-title" class="section-title">
+              O QUE SEPARA VOCÊ DA SUA<br />
+              <span class="text-accent">PRIMEIRA OPERAÇÃO LUCRATIVA?</span>
+            </h2>
+            <p class="section-subtitle">
+              Na aula, vou abrir o jogo e mostrar o processo na prática.
+            </p>
+          </header>
+
+          <div class="timeline" id="stages-timeline">
+            <div class="timeline__rail" aria-hidden="true">
+              <div class="timeline__fill" id="timeline-fill"></div>
+            </div>
+
+            <article class="stage-item is-lit reveal" data-stage="1">
+              <div class="stage-item__num" aria-hidden="true">1</div>
+              <div class="stage-item__card">
+                <h3>Encontrar oportunidades lucrativas</h3>
+                <p>Como identificar produtos com potencial de venda sem depender de achismos.</p>
+              </div>
+            </article>
+
+            <article class="stage-item is-lit reveal" data-stage="2">
+              <div class="stage-item__num" aria-hidden="true">2</div>
+              <div class="stage-item__card">
+                <h3>Criar sua oferta do absoluto zero</h3>
+                <p>Utilizando inteligência artificial para acelerar praticamente todo o processo de criação.</p>
+              </div>
+            </article>
+
+            <article class="stage-item reveal" data-stage="3">
+              <div class="stage-item__num" aria-hidden="true">3</div>
+              <div class="stage-item__card">
+                <h3>Construir sua máquina de vendas</h3>
+                <p>Produto, página de vendas, criativos e estrutura de tráfego.</p>
+              </div>
+            </article>
+
+            <article class="stage-item reveal" data-stage="4">
+              <div class="stage-item__num" aria-hidden="true">4</div>
+              <div class="stage-item__card">
+                <h3>O plano de 21 dias</h3>
+                <p>Um roteiro de execução para buscar suas primeiras vendas e avançar rumo aos R$ 1.000 por dia.</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="stages__cta reveal">
+            <a href="#form-final-wrap" class="btn-cta btn-cta--inline">
+              <span class="btn-cta__label">QUERO PARTICIPAR GRATUITAMENTE</span>
+              <span class="btn-cta__arrow" aria-hidden="true">→</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. APRESENTAÇÃO DO ESPECIALISTA -->
+      <section class="specialist" aria-labelledby="specialist-title">
+        <div class="container specialist__grid">
+          <div class="specialist__media-col">
+            <div class="compare-wrap">
+              <div class="compare-card" id="compare-card">
+                <img
+                  src="assets/img/story-before.jpg"
+                  alt="Cena editorial ilustrativa de obra representando o ponto de partida descrito na página de referência"
+                  width="768"
+                  height="1024"
+                  loading="lazy"
+                  class="compare-card__img compare-card__img--before"
+                />
+                <div class="compare-card__scanlines" aria-hidden="true"></div>
+
+                <div class="compare-card__after" id="compare-after">
+                  <img
+                    src="assets/img/story-after.jpg"
+                    alt="Cena editorial ilustrativa noturna à beira de piscina representando a evolução descrita na página de referência"
+                    width="768"
+                    height="1024"
+                    loading="lazy"
+                    class="compare-card__img"
+                  />
+                </div>
+
+                <div class="compare-card__divider" id="compare-divider" aria-hidden="true"></div>
+
+                <div class="compare-card__badge compare-card__badge--before">
+                  <span>HÁ 11 MESES</span>
+                  <strong>R$ 80/DIA</strong>
+                </div>
+                <div class="compare-card__badge compare-card__badge--after">
+                  <span>HOJE</span>
+                  <strong id="compare-counter">+R$ 260 MIL</strong>
+                </div>
+
+                <label class="sr-only" for="compare-slider">
+                  Comparar imagens ilustrativas Antes e Hoje
+                </label>
+                <input
+                  id="compare-slider"
+                  class="compare-card__range"
+                  type="range"
+                  min="0"
+                  max="100"
+                  value="52"
+                  aria-label="Controle deslizante Antes e Hoje"
+                />
+              </div>
+
+              <div class="compare-meter" aria-hidden="true">
+                <span>ANTES</span>
+                <div class="compare-meter__track">
+                  <div class="compare-meter__bar" id="compare-meter-bar"></div>
+                </div>
+                <span>HOJE</span>
+              </div>
+              <p class="asset-note">
+                Imagens ilustrativas geradas localmente para reproduzir o layout comparativo da referência.
+              </p>
+            </div>
+          </div>
+
+          <div class="specialist__copy-col reveal">
+            <p class="badge-pill">QUEM VAI TE ENSINAR</p>
+
+            <h2 id="specialist-title" class="section-title section-title--left">
+              DE <span class="text-accent">R$80 POR DIA</span> EM UMA OBRA A <span class="text-accent">+R$260 MIL</span> COM LOW TICKET EM 11 MESES.
+            </h2>
+
+            <div class="kpi-row" aria-label="Números exibidos na página de referência">
+              <div class="kpi-card">
+                <strong class="kpi-card__val">R$ 80</strong>
+                <span class="kpi-card__label">POR DIA NA OBRA</span>
+              </div>
+              <div class="kpi-card">
+                <strong class="kpi-card__val">+R$ 40 mil</strong>
+                <span class="kpi-card__label">NO 1º MÊS</span>
+              </div>
+              <div class="kpi-card">
+                <strong class="kpi-card__val">+200</strong>
+                <span class="kpi-card__label">NA COMUNIDADE</span>
+              </div>
+            </div>
+
+            <div class="specialist__bio">
+              <p>
+                Meu nome é <strong>Kauã Henrique</strong>. Há 11 meses, eu trabalhava em uma
+                obra, ganhando R$80 por dia, sem imaginar que minha vida estava prestes a mudar.
+              </p>
+              <p>
+                Foi quando descobri o mercado de Low Ticket. No meu primeiro mês, faturei
+                <strong>mais de R$40 mil</strong> com um único produto digital. Continuei testando
+                ofertas, anúncios e estratégias até ultrapassar <strong>R$260 mil</strong> em
+                faturamento em menos de 11 meses.
+              </p>
+              <p>
+                Mas eu não queria guardar tudo isso só pra mim. Foi assim que nasceu o
+                <strong>Fábrica de Low Ticket</strong>, uma comunidade que hoje reúne mais de
+                <strong>200 pessoas</strong> em busca de resultados reais.
+              </p>
+              <p>
+                Aqui, eu te ensino o processo que usei, do absoluto zero até colocar sua primeira
+                oferta no ar. Sem precisar começar sabendo tudo e sem perder meses tentando descobrir
+                sozinho o que funciona.
+              </p>
+              <p class="specialist__closing">
+                Eu já percorri esse caminho. Agora, quero te mostrar como começar o seu.
+              </p>
+              <p class="reference-attribution">
+                Nota de transparência: nome, narrativa e valores acima pertencem à página de
+                referência analisada (<code>fabricadelowticket.com/aulao/</code>), reproduzidos
+                apenas para validação de fidelidade estrutural.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. RESULTADOS E PROVAS SOCIAIS (CARROSSEL) -->
+      <section class="proof" aria-labelledby="proof-title">
+        <div class="container">
+          <header class="proof__header reveal">
+            <h2 id="proof-title" class="section-title">
+              EU JÁ PERCORRI ESSE CAMINHO.<br />
+              <span class="text-accent">E NÃO FUI O ÚNICO.</span>
+            </h2>
+            <p class="section-subtitle">
+              Conheça histórias reais de pessoas da minha comunidade que começaram a construir suas
+              operações de Low Ticket.
+            </p>
+            <p class="proof__disclaimer">
+              Representação demonstrativa da galeria exibida na página de referência — prints
+              pessoais originais não foram redistribuídos nem fabricados.
+            </p>
+          </header>
+        </div>
+
+        <div class="carousel-shell" role="region" aria-roledescription="carrossel" aria-label="Galeria demonstrativa de relatos da comunidade">
+          <button
+            type="button"
+            class="carousel-btn carousel-btn--prev"
+            id="carousel-prev"
+            aria-label="Slide anterior"
+          >
+            <span aria-hidden="true">‹</span>
+          </button>
+
+          <div class="carousel-track" id="carousel-track" tabindex="0">
+            <!-- Cartões demonstrativos estruturais fiéis à proporção 240x519 da referência -->
+            <button type="button" class="proof-card" data-proof-index="0">
+              <span class="proof-card__top">
+                <span class="proof-card__avatar" aria-hidden="true">01</span>
+                <span class="proof-card__meta">
+                  <strong>Slot de Prova Social #01</strong>
+                  <span class="proof-card__sub">Referência: Comunidade</span>
+                </span>
+              </span>
+              <span class="proof-card__screen">
+                <span class="proof-card__pill">COMPOSIÇÃO DA REFERÊNCIA</span>
+                <span class="proof-card__msg">
+                  Na página original, este espaço exibe captura vertical de notificações Pix em
+                  grupo de comunidade no WhatsApp.
+                </span>
+                <span class="proof-card__bars" aria-hidden="true">
+                  <span></span><span></span><span></span>
+                </span>
+                <span class="proof-card__foot">Clique para inspecionar detalhe</span>
+              </span>
+            </button>
+
+            <button type="button" class="proof-card" data-proof-index="1">
+              <span class="proof-card__top">
+                <span class="proof-card__avatar" aria-hidden="true">02</span>
+                <span class="proof-card__meta">
+                  <strong>Slot de Prova Social #02</strong>
+                  <span class="proof-card__sub">Referência: Comunidade</span>
+                </span>
+              </span>
+              <span class="proof-card__screen proof-card__screen--dark">
+                <span class="proof-card__pill">COMPOSIÇÃO DA REFERÊNCIA</span>
+                <span class="proof-card__msg">
+                  Espaço destinado a captura de painel de vendas diário compartilhada no grupo
+                  (dados pessoais omitidos neste teste).
+                </span>
+                <span class="proof-card__metric-mock" aria-hidden="true">
+                  <span><small>Tipo</small><b>Painel</b></span>
+                  <span><small>Proporção</small><b>9:19</b></span>
+                </span>
+                <span class="proof-card__foot">Clique para inspecionar detalhe</span>
+              </span>
+            </button>
+
+            <button type="button" class="proof-card" data-proof-index="2">
+              <span class="proof-card__top">
+                <span class="proof-card__avatar" aria-hidden="true">03</span>
+                <span class="proof-card__meta">
+                  <strong>Slot de Prova Social #03</strong>
+                  <span class="proof-card__sub">Referência: Comunidade</span>
+                </span>
+              </span>
+              <span class="proof-card__screen">
+                <span class="proof-card__pill">COMPOSIÇÃO DA REFERÊNCIA</span>
+                <span class="proof-card__msg">
+                  Captura de conversa destacando interação entre participantes durante testes de
+                  oferta de Low Ticket.
+                </span>
+                <span class="proof-card__bubble" aria-hidden="true">Interação da comunidade</span>
+                <span class="proof-card__bubble proof-card__bubble--reply" aria-hidden="true">Feedback no grupo</span>
+                <span class="proof-card__foot">Clique para inspecionar detalhe</span>
+              </span>
+            </button>
+
+            <button type="button" class="proof-card" data-proof-index="3">
+              <span class="proof-card__top">
+                <span class="proof-card__avatar" aria-hidden="true">04</span>
+                <span class="proof-card__meta">
+                  <strong>Slot de Prova Social #04</strong>
+                  <span class="proof-card__sub">Referência: Comunidade</span>
+                </span>
+              </span>
+              <span class="proof-card__screen proof-card__screen--dark">
+                <span class="proof-card__pill">COMPOSIÇÃO DA REFERÊNCIA</span>
+                <span class="proof-card__msg">
+                  Registro visual de primeira compra citada na comunidade — sem uso de fotos ou
+                  nomes de terceiros neste ambiente isolado.
+                </span>
+                <span class="proof-card__bars" aria-hidden="true">
+                  <span></span><span></span>
+                </span>
+                <span class="proof-card__foot">Clique para inspecionar detalhe</span>
+              </span>
+            </button>
+
+            <button type="button" class="proof-card" data-proof-index="4">
+              <span class="proof-card__top">
+                <span class="proof-card__avatar" aria-hidden="true">05</span>
+                <span class="proof-card__meta">
+                  <strong>Slot de Prova Social #05</strong>
+                  <span class="proof-card__sub">Referência: Comunidade</span>
+                </span>
+              </span>
+              <span class="proof-card__screen">
+                <span class="proof-card__pill">COMPOSIÇÃO DA REFERÊNCIA</span>
+                <span class="proof-card__msg">
+                  Captura vertical de acompanhamento de campanha e margem exibida na referência.
+                </span>
+                <span class="proof-card__metric-mock" aria-hidden="true">
+                  <span><small>Formato</small><b>Mobile</b></span>
+                  <span><small>Ação</small><b>Lightbox</b></span>
+                </span>
+                <span class="proof-card__foot">Clique para inspecionar detalhe</span>
+              </span>
+            </button>
+
+            <button type="button" class="proof-card" data-proof-index="5">
+              <span class="proof-card__top">
+                <span class="proof-card__avatar" aria-hidden="true">06</span>
+                <span class="proof-card__meta">
+                  <strong>Slot de Prova Social #06</strong>
+                  <span class="proof-card__sub">Referência: Comunidade</span>
+                </span>
+              </span>
+              <span class="proof-card__screen proof-card__screen--dark">
+                <span class="proof-card__pill">COMPOSIÇÃO DA REFERÊNCIA</span>
+                <span class="proof-card__msg">
+                  Na página original, o carrossel horizontal reúne 30 capturas com navegação por
+                  setas laterais e ampliação em modal.
+                </span>
+                <span class="proof-card__bubble" aria-hidden="true">Total na ref.: 30 slots</span>
+                <span class="proof-card__foot">Clique para inspecionar detalhe</span>
+              </span>
+            </button>
+          </div>
+
+          <button
+            type="button"
+            class="carousel-btn carousel-btn--next"
+            id="carousel-next"
+            aria-label="Próximo slide"
+          >
+            <span aria-hidden="true">›</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- 7. CTA FINAL E SEGUNDO FORMULÁRIO -->
+      <section class="final-cta" aria-labelledby="final-cta-title">
+        <div class="container container--narrow">
+          <div class="final-cta__header reveal">
+            <h2 id="final-cta-title" class="section-title">
+              O CALENDÁRIO VAI MUDAR <span class="text-accent">DE<br />QUALQUER FORMA.</span>
+            </h2>
+            <p class="final-cta__lead">A questão é: o que vai mudar na sua vida?</p>
+            <p class="section-subtitle">
+              Você pode entrar em 2027 fazendo as mesmas promessas ou entrar com
+              <strong>um plano em mãos</strong> e os primeiros passos já dados.
+            </p>
+          </div>
+
+          <div class="date-box reveal">
+            <span class="date-box__date">11 DE DEZEMBRO</span>
+            <span class="date-box__sub">ONLINE, AO VIVO E 100% GRATUITO</span>
+          </div>
+
+          <div class="form-card form-card--glow" id="form-final-wrap">
+            <p class="demo-banner">
+              <span class="demo-banner__dot" aria-hidden="true"></span>
+              Modo demonstrativo local — nenhum dado é enviado
+            </p>
+
+            <form class="lead-form" id="form-final" data-form-label="final" novalidate>
+              <div class="field">
+                <label for="final-nome">SEU PRIMEIRO NOME</label>
+                <input
+                  id="final-nome"
+                  name="nome"
+                  type="text"
+                  autocomplete="given-name"
+                  placeholder="Seu primeiro nome"
+                  aria-describedby="final-nome-error"
+                  required
+                />
+                <span id="final-nome-error" class="field__error" role="alert"></span>
+              </div>
+
+              <div class="field">
+                <label for="final-email">SEU MELHOR E-MAIL</label>
+                <input
+                  id="final-email"
+                  name="email"
+                  type="email"
+                  autocomplete="email"
+                  placeholder="Seu melhor e-mail"
+                  aria-describedby="final-email-error"
+                  required
+                />
+                <span id="final-email-error" class="field__error" role="alert"></span>
+              </div>
+
+              <div class="field">
+                <label for="final-whatsapp">SEU WHATSAPP</label>
+                <div class="phone-row">
+                  <div class="ddi-wrap">
+                    <select
+                      id="final-ddi"
+                      name="ddi"
+                      aria-label="Código do país (DDI)"
+                    ></select>
+                  </div>
+                  <input
+                    id="final-whatsapp"
+                    name="whatsapp"
+                    type="tel"
+                    inputmode="tel"
+                    autocomplete="tel-national"
+                    placeholder="(11) 99999-9999"
+                    aria-describedby="final-whatsapp-error"
+                    required
+                  />
+                </div>
+                <span id="final-whatsapp-error" class="field__error" role="alert"></span>
+              </div>
+
+              <div class="form-alert" id="final-form-alert" role="alert" hidden></div>
+
+              <button type="submit" class="btn-cta">
+                <span class="btn-cta__label">QUERO COMEÇAR MINHA VIRADA</span>
+                <span class="btn-cta__arrow" aria-hidden="true">→</span>
+                <span class="btn-cta__spinner" aria-hidden="true"></span>
+              </button>
+
+              <p class="form-microcopy">
+                Inscreva-se e receba as instruções pelo WhatsApp. (Simulação local)
+              </p>
+            </form>
+
+            <div class="form-success" id="final-success" role="status" aria-live="polite" tabindex="-1" hidden>
+              <div class="form-success__icon" aria-hidden="true">✓</div>
+              <h2 class="form-success__title">Inscrição confirmada!</h2>
+              <p class="form-success__text" data-success-summary>
+                Você acabou de testar o segundo formulário em modo local.
+              </p>
+              <p class="form-success__note">
+                Nenhum dado foi enviado externamente. Esta é uma validação técnica do Agent Framework V2.2.
+              </p>
+              <button type="button" class="btn-reset" data-reset-form="form-final">
+                Testar nova simulação
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- 8. RODAPÉ -->
+    <footer class="footer">
+      <div class="container">
+        <p>© Kauã Henrique · Todos os direitos reservados (atribuição do conteúdo da referência)</p>
+        <p class="footer__demo">
+          Recriação demonstrativa isolada produzida pelo Teste Prático V2.2 — sem vínculo comercial,
+          sem coleta real de dados e sem envio externo.
+        </p>
+      </div>
+    </footer>
+
+    <!-- Botão flutuante de áudio (reposicionado no mobile para não sobrepor o formulário) -->
+    <button
+      type="button"
+      id="audio-toggle"
+      class="audio-btn"
+      aria-pressed="false"
+      aria-label="Alternar trilha sonora demonstrativa"
+      title="Áudio demonstrativo (mutado por padrão)"
+    >
+      <svg class="audio-btn__on" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" />
+        <path d="M15.5 8.5a5 5 0 0 1 0 7" />
+        <path d="M19 5a9.5 9.5 0 0 1 0 14" />
+      </svg>
+      <svg class="audio-btn__off" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" />
+        <line x1="23" y1="9" x2="17" y2="15" />
+        <line x1="17" y1="9" x2="23" y2="15" />
+      </svg>
+    </button>
+
+    <!-- Barra sticky mobile inferior (inclui CTA + slot limpo para o áudio no mobile) -->
+    <div id="mobile-sticky-cta" class="mobile-sticky-cta" aria-label="Ações rápidas móveis">
+      <a href="#form-final-wrap" class="btn-cta btn-cta--mobile">
+        <span class="btn-cta__label btn-cta__label--full">Quero meu plano de 21 dias</span>
+        <span class="btn-cta__label btn-cta__label--short">Quero meu plano</span>
+        <span class="btn-cta__arrow" aria-hidden="true">→</span>
+      </a>
+    </div>
+
+    <!-- Modal / Lightbox acessível -->
+    <div
+      id="proof-modal"
+      class="modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modal-title"
+      hidden
+    >
+      <div class="modal__backdrop" data-close-modal></div>
+      <div class="modal__panel" role="document">
+        <button
+          type="button"
+          class="modal__close"
+          id="modal-close"
+          aria-label="Fechar visualização"
+        >
+          <span aria-hidden="true">&times;</span>
+        </button>
+        <p class="badge-pill modal__badge">DETALHE DO CARROSSEL</p>
+        <h3 id="modal-title" class="modal__title">Slot de Prova Social</h3>
+        <p id="modal-body" class="modal__body"></p>
+        <p class="modal__disclaimer">
+          Conteúdo de terceiros não foi copiado nem fabricado. Este modal valida o comportamento
+          acessível de ampliação (foco, Escape e retorno de foco) previsto na referência.
+        </p>
+      </div>
+    </div>
+
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

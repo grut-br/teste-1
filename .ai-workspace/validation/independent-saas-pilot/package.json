@@ -1,0 +1,12 @@
+{
+  "name": "servicehub-pilot",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Independent multi-tenant SaaS pilot for service order management (zero external dependencies PoC).",
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "node scripts/run-tests.mjs",
+    "start": "node scripts/start.mjs"
+  }
+}

@@ -1,0 +1,1060 @@
+{
+  "generatedAt": "2026-12-06T05:28:39.688Z",
+  "chromePath": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+  "lighthouseVersion": "13.6.0",
+  "includeStarterKits": true,
+  "notes": [
+    "Homepage (/) medida em build de produção Static Export (out/), 3 execuções por dispositivo (mediana).",
+    "Starter Kits medidos em next dev (2 execuções por dispositivo) porque retornam HTTP 404 intencional em produção (ADR-W8-002).",
+    "INP de campo não é mensurado em carregamento frio de laboratório; TBT e Max Potential FID são proxies laboratoriais.",
+    "JS transferido por rota reflete o payload real da página, distinto do orçamento total compilado em .next/static/chunks."
+  ],
+  "results": [
+    {
+      "route": "/",
+      "label": "Homepage (/)",
+      "device": "desktop",
+      "environment": "production (Static Export out/)",
+      "runsCount": 3,
+      "lighthouseVersion": "13.6.0",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "bestPractices": 96,
+        "seo": 100
+      },
+      "metrics": {
+        "lcpMs": 205.34699999999998,
+        "cls": 0,
+        "fcpMs": 205.34699999999998,
+        "tbtMs": 0,
+        "speedIndexMs": 205.34699999999998,
+        "maxPotentialFidMs": 19,
+        "inpNote": "INP de campo não é medido em carregamento frio do Lighthouse; Max Potential FID e TBT registrados como proxies laboratoriais."
+      },
+      "transfer": {
+        "jsTransferBytes": 136643,
+        "jsResourceBytes": 0,
+        "cssTransferBytes": 9445,
+        "cssResourceBytes": 0,
+        "totalTransferBytes": 149137
+      },
+      "runs": [
+        {
+          "lighthouseVersion": "13.6.0",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+          "scores": {
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 96,
+            "seo": 100
+          },
+          "metrics": {
+            "lcpMs": 211.4262,
+            "cls": 0,
+            "fcpMs": 211.4262,
+            "tbtMs": 0,
+            "speedIndexMs": 211.4262,
+            "maxPotentialFidMs": 18
+          },
+          "transfer": {
+            "jsBytes": 136643,
+            "jsResourceBytes": 0,
+            "cssBytes": 9445,
+            "cssResourceBytes": 0,
+            "totalBytes": 149137
+          }
+        },
+        {
+          "lighthouseVersion": "13.6.0",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+          "scores": {
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 96,
+            "seo": 100
+          },
+          "metrics": {
+            "lcpMs": 205.34699999999998,
+            "cls": 0,
+            "fcpMs": 205.34699999999998,
+            "tbtMs": 0,
+            "speedIndexMs": 205.34699999999998,
+            "maxPotentialFidMs": 21
+          },
+          "transfer": {
+            "jsBytes": 136643,
+            "jsResourceBytes": 0,
+            "cssBytes": 9445,
+            "cssResourceBytes": 0,
+            "totalBytes": 149137
+          }
+        },
+        {
+          "lighthouseVersion": "13.6.0",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+          "scores": {
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 96,
+            "seo": 100
+          },
+          "metrics": {
+            "lcpMs": 204.53730000000002,
+            "cls": 0,
+            "fcpMs": 204.53730000000002,
+            "tbtMs": 0,
+            "speedIndexMs": 204.53730000000002,
+            "maxPotentialFidMs": 19
+          },
+          "transfer": {
+            "jsBytes": 136643,
+            "jsResourceBytes": 0,
+            "cssBytes": 9445,
+            "cssResourceBytes": 0,
+            "totalBytes": 149137
+          }
+        }
+      ]
+    },
+    {
+      "route": "/",
+      "label": "Homepage (/)",
+      "device": "mobile",
+      "environment": "production (Static Export out/)",
+      "runsCount": 3,
+      "lighthouseVersion": "13.6.0",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "bestPractices": 96,
+        "seo": 100
+      },
+      "metrics": {
+        "lcpMs": 757.3091999999999,
+        "cls": 0,
+        "fcpMs": 757.3091999999999,
+        "tbtMs": 35,
+        "speedIndexMs": 757.3091999999999,
+        "maxPotentialFidMs": 85,
+        "inpNote": "INP de campo não é medido em carregamento frio do Lighthouse; Max Potential FID e TBT registrados como proxies laboratoriais."
+      },
+      "transfer": {
+        "jsTransferBytes": 136643,
+        "jsResourceBytes": 0,
+        "cssTransferBytes": 9445,
+        "cssResourceBytes": 0,
+        "totalTransferBytes": 149137
+      },
+      "runs": [
+        {
+          "lighthouseVersion": "13.6.0",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+          "scores": {
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 96,
+            "seo": 100
+          },
+          "metrics": {
+            "lcpMs": 759.2152000000001,
+            "cls": 0,
+            "fcpMs": 759.2152000000001,
+            "tbtMs": 14.5,
+            "speedIndexMs": 759.2152000000001,
+            "maxPotentialFidMs": 79
+          },
+          "transfer": {
+            "jsBytes": 136643,
+            "jsResourceBytes": 0,
+            "cssBytes": 9445,
+            "cssResourceBytes": 0,
+            "totalBytes": 149137
+          }
+        },
+        {
+          "lighthouseVersion": "13.6.0",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+          "scores": {
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 96,
+            "seo": 100
+          },
+          "metrics": {
+            "lcpMs": 757.3091999999999,
+            "cls": 0,
+            "fcpMs": 757.3091999999999,
+            "tbtMs": 39,
+            "speedIndexMs": 757.3091999999999,
+            "maxPotentialFidMs": 89
+          },
+          "transfer": {
+            "jsBytes": 136643,
+            "jsResourceBytes": 0,
+            "cssBytes": 9445,
+            "cssResourceBytes": 0,
+            "totalBytes": 149137
+          }
+        },
+        {
+          "lighthouseVersion": "13.6.0",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+          "scores": {
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 96,
+            "seo": 100
+          },
+          "metrics": {
+            "lcpMs": 754.4463000000001,
+            "cls": 0,
+            "fcpMs": 754.4463000000001,
+            "tbtMs": 35,
+            "speedIndexMs": 754.4463000000001,
+            "maxPotentialFidMs": 85
+          },
+          "transfer": {
+            "jsBytes": 136643,
+            "jsResourceBytes": 0,
+            "cssBytes": 9445,
+            "cssResourceBytes": 0,
+            "totalBytes": 149137
+          }
+        }
+      ]
+    },
+    {
+      "route": "/starter-kits/institutional",
+      "label": "Starter Kit Institucional",
+      "device": "desktop",
+      "environment": "development (next dev; produção retorna HTTP 404 por ADR-W8-002)",
+      "runsCount": 2,
+      "lighthouseVersion": "13.6.0",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "bestPractices": 96,
+        "seo": 63
+      },
+      "metrics": {
+        "lcpMs": 211.68115,
+        "cls": 0,
+        "fcpMs": 211.68115,
+        "tbtMs": 0,
+        "speedIndexMs": 212.9585195810028,
+        "maxPotentialFidMs": 36.5,
+        "inpNote": "INP de campo não é medido em carregamento frio do Lighthouse; Max Potential FID e TBT registrados como proxies laboratoriais."
+      },
+      "transfer": {
+        "jsTransferBytes": 835079,
+        "jsResourceBytes": 0,
+        "cssTransferBytes": 10473,
+        "cssResourceBytes": 0,
+        "totalTransferBytes": 854861.5
+      },
+      "runs": [
+        {
+          "lighthouseVersion": "13.6.0",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+          "scores": {
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 96,
+            "seo": 63
+          },
+          "metrics": {
+            "lcpMs": 211.8673,
+            "cls": 0,
+            "fcpMs": 211.8673,
+            "tbtMs": 0,
+            "speedIndexMs": 214.4220391620056,
+            "maxPotentialFidMs": 41
+          },
+          "transfer": {
+            "jsBytes": 835079,
+            "jsResourceBytes": 0,
+            "cssBytes": 10473,
+            "cssResourceBytes": 0,
+            "totalBytes": 854862
+          }
+        },
+        {
+          "lighthouseVersion": "13.6.0",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+          "scores": {
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 96,
+            "seo": 63
+          },
+          "metrics": {
+            "lcpMs": 211.495,
+            "cls": 0,
+            "fcpMs": 211.495,
+            "tbtMs": 0,
+            "speedIndexMs": 211.495,
+            "maxPotentialFidMs": 32
+          },
+          "transfer": {
+            "jsBytes": 835079,
+            "jsResourceBytes": 0,
+            "cssBytes": 10473,
+            "cssResourceBytes": 0,
+            "totalBytes": 854861
+          }
+        }
+      ]
+    },
+    {
+      "route": "/starter-kits/institutional",
+      "label": "Starter Kit Institucional",
+      "device": "mobile",
+      "environment": "development (next dev; produção retorna HTTP 404 por ADR-W8-002)",
+      "runsCount": 2,
+      "lighthouseVersion": "13.6.0",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "bestPractices": 96,
+        "seo": 63
+      },
+      "metrics": {
+        "lcpMs": 760.30165,
+        "cls": 0,
+        "fcpMs": 760.30165,
+        "tbtMs": 67.25,
+        "speedIndexMs": 760.30165,
+        "maxPotentialFidMs": 128.5,
+        "inpNote": "INP de campo não é medido em carregamento frio do Lighthouse; Max Potential FID e TBT registrados como proxies laboratoriais."
+      },
+      "transfer": {
+        "jsTransferBytes": 835079,
+        "jsResourceBytes": 0,
+        "cssTransferBytes": 10473,
+        "cssResourceBytes": 0,
+        "totalTransferBytes": 854861
+      },
+      "runs": [
+        {
+          "lighthouseVersion": "13.6.0",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+          "scores": {
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 96,
+            "seo": 63
+          },
+          "metrics": {
+            "lcpMs": 761.0932,
+            "cls": 0,
+            "fcpMs": 761.0932,
+            "tbtMs": 62.5,
+            "speedIndexMs": 761.0932,
+            "maxPotentialFidMs": 135
+          },
+          "transfer": {
+            "jsBytes": 835079,
+            "jsResourceBytes": 0,
+            "cssBytes": 10473,
+            "cssResourceBytes": 0,
+            "totalBytes": 854860
+          }
+        },
+        {
+          "lighthouseVersion": "13.6.0",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+          "scores": {
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 96,
+            "seo": 63
+          },
+          "metrics": {
+            "lcpMs": 759.5101,
+            "cls": 0,
+            "fcpMs": 759.5101,
+            "tbtMs": 72,
+            "speedIndexMs": 759.5101,
+            "maxPotentialFidMs": 122
+          },
+          "transfer": {
+            "jsBytes": 835079,
+            "jsResourceBytes": 0,
+            "cssBytes": 10473,
+            "cssResourceBytes": 0,
+            "totalBytes": 854862
+          }
+        }
+      ]
+    },
+    {
+      "route": "/starter-kits/landing",
+      "label": "Starter Kit Landing Page",
+      "device": "desktop",
+      "environment": "development (next dev; produção retorna HTTP 404 por ADR-W8-002)",
+      "runsCount": 2,
+      "lighthouseVersion": "13.6.0",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "bestPractices": 96,
+        "seo": 63
+      },
+      "metrics": {
+        "lcpMs": 208.5534,
+        "cls": 0,
+        "fcpMs": 208.5534,
+        "tbtMs": 0,
+        "speedIndexMs": 208.5534,
+        "maxPotentialFidMs": 22,
+        "inpNote": "INP de campo não é medido em carregamento frio do Lighthouse; Max Potential FID e TBT registrados como proxies laboratoriais."
+      },
+      "transfer": {
+        "jsTransferBytes": 835079,
+        "jsResourceBytes": 0,
+        "cssTransferBytes": 10473,
+        "cssResourceBytes": 0,
+        "totalTransferBytes": 854747
+      },
+      "runs": [
+        {
+          "lighthouseVersion": "13.6.0",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+          "scores": {
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 96,
+            "seo": 63
+          },
+          "metrics": {
+            "lcpMs": 207.45710000000003,
+            "cls": 0,
+            "fcpMs": 207.45710000000003,
+            "tbtMs": 0,
+            "speedIndexMs": 207.45710000000003,
+            "maxPotentialFidMs": 20
+          },
+          "transfer": {
+            "jsBytes": 835079,
+            "jsResourceBytes": 0,
+            "cssBytes": 10473,
+            "cssResourceBytes": 0,
+            "totalBytes": 854746
+          }
+        },
+        {
+          "lighthouseVersion": "13.6.0",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+          "scores": {
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 96,
+            "seo": 63
+          },
+          "metrics": {
+            "lcpMs": 209.6497,
+            "cls": 0,
+            "fcpMs": 209.6497,
+            "tbtMs": 0,
+            "speedIndexMs": 209.6497,
+            "maxPotentialFidMs": 24
+          },
+          "transfer": {
+            "jsBytes": 835079,
+            "jsResourceBytes": 0,
+            "cssBytes": 10473,
+            "cssResourceBytes": 0,
+            "totalBytes": 854748
+          }
+        }
+      ]
+    },
+    {
+      "route": "/starter-kits/landing",
+      "label": "Starter Kit Landing Page",
+      "device": "mobile",
+      "environment": "development (next dev; produção retorna HTTP 404 por ADR-W8-002)",
+      "runsCount": 2,
+      "lighthouseVersion": "13.6.0",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "bestPractices": 96,
+        "seo": 63
+      },
+      "metrics": {
+        "lcpMs": 758.31385,
+        "cls": 0,
+        "fcpMs": 758.31385,
+        "tbtMs": 65,
+        "speedIndexMs": 758.31385,
+        "maxPotentialFidMs": 138.5,
+        "inpNote": "INP de campo não é medido em carregamento frio do Lighthouse; Max Potential FID e TBT registrados como proxies laboratoriais."
+      },
+      "transfer": {
+        "jsTransferBytes": 835079,
+        "jsResourceBytes": 0,
+        "cssTransferBytes": 10473,
+        "cssResourceBytes": 0,
+        "totalTransferBytes": 854746.5
+      },
+      "runs": [
+        {
+          "lighthouseVersion": "13.6.0",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+          "scores": {
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 96,
+            "seo": 63
+          },
+          "metrics": {
+            "lcpMs": 759.0213000000001,
+            "cls": 0,
+            "fcpMs": 759.0213000000001,
+            "tbtMs": 78,
+            "speedIndexMs": 759.0213000000001,
+            "maxPotentialFidMs": 152
+          },
+          "transfer": {
+            "jsBytes": 835079,
+            "jsResourceBytes": 0,
+            "cssBytes": 10473,
+            "cssResourceBytes": 0,
+            "totalBytes": 854746
+          }
+        },
+        {
+          "lighthouseVersion": "13.6.0",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+          "scores": {
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 96,
+            "seo": 63
+          },
+          "metrics": {
+            "lcpMs": 757.6063999999999,
+            "cls": 0,
+            "fcpMs": 757.6063999999999,
+            "tbtMs": 52,
+            "speedIndexMs": 757.6063999999999,
+            "maxPotentialFidMs": 125
+          },
+          "transfer": {
+            "jsBytes": 835079,
+            "jsResourceBytes": 0,
+            "cssBytes": 10473,
+            "cssResourceBytes": 0,
+            "totalBytes": 854747
+          }
+        }
+      ]
+    },
+    {
+      "route": "/starter-kits/clinic",
+      "label": "Starter Kit Clínica",
+      "device": "desktop",
+      "environment": "development (next dev; produção retorna HTTP 404 por ADR-W8-002)",
+      "runsCount": 2,
+      "lighthouseVersion": "13.6.0",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "bestPractices": 96,
+        "seo": 63
+      },
+      "metrics": {
+        "lcpMs": 209.1874,
+        "cls": 0,
+        "fcpMs": 209.1874,
+        "tbtMs": 0,
+        "speedIndexMs": 209.1874,
+        "maxPotentialFidMs": 27.999999999999943,
+        "inpNote": "INP de campo não é medido em carregamento frio do Lighthouse; Max Potential FID e TBT registrados como proxies laboratoriais."
+      },
+      "transfer": {
+        "jsTransferBytes": 835079,
+        "jsResourceBytes": 0,
+        "cssTransferBytes": 10473,
+        "cssResourceBytes": 0,
+        "totalTransferBytes": 854985
+      },
+      "runs": [
+        {
+          "lighthouseVersion": "13.6.0",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+          "scores": {
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 96,
+            "seo": 63
+          },
+          "metrics": {
+            "lcpMs": 208.3428,
+            "cls": 0,
+            "fcpMs": 208.3428,
+            "tbtMs": 0,
+            "speedIndexMs": 208.3428,
+            "maxPotentialFidMs": 25
+          },
+          "transfer": {
+            "jsBytes": 835079,
+            "jsResourceBytes": 0,
+            "cssBytes": 10473,
+            "cssResourceBytes": 0,
+            "totalBytes": 854985
+          }
+        },
+        {
+          "lighthouseVersion": "13.6.0",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+          "scores": {
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 96,
+            "seo": 63
+          },
+          "metrics": {
+            "lcpMs": 210.03199999999998,
+            "cls": 0,
+            "fcpMs": 210.03199999999998,
+            "tbtMs": 0,
+            "speedIndexMs": 210.03199999999998,
+            "maxPotentialFidMs": 30.999999999999886
+          },
+          "transfer": {
+            "jsBytes": 835079,
+            "jsResourceBytes": 0,
+            "cssBytes": 10473,
+            "cssResourceBytes": 0,
+            "totalBytes": 854985
+          }
+        }
+      ]
+    },
+    {
+      "route": "/starter-kits/clinic",
+      "label": "Starter Kit Clínica",
+      "device": "mobile",
+      "environment": "development (next dev; produção retorna HTTP 404 por ADR-W8-002)",
+      "runsCount": 2,
+      "lighthouseVersion": "13.6.0",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "bestPractices": 96,
+        "seo": 63
+      },
+      "metrics": {
+        "lcpMs": 760.3999,
+        "cls": 0,
+        "fcpMs": 760.3999,
+        "tbtMs": 69,
+        "speedIndexMs": 760.3999,
+        "maxPotentialFidMs": 140,
+        "inpNote": "INP de campo não é medido em carregamento frio do Lighthouse; Max Potential FID e TBT registrados como proxies laboratoriais."
+      },
+      "transfer": {
+        "jsTransferBytes": 835079,
+        "jsResourceBytes": 0,
+        "cssTransferBytes": 10473,
+        "cssResourceBytes": 0,
+        "totalTransferBytes": 854986
+      },
+      "runs": [
+        {
+          "lighthouseVersion": "13.6.0",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+          "scores": {
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 96,
+            "seo": 63
+          },
+          "metrics": {
+            "lcpMs": 760.8045,
+            "cls": 0,
+            "fcpMs": 760.8045,
+            "tbtMs": 82.5,
+            "speedIndexMs": 760.8045,
+            "maxPotentialFidMs": 153
+          },
+          "transfer": {
+            "jsBytes": 835079,
+            "jsResourceBytes": 0,
+            "cssBytes": 10473,
+            "cssResourceBytes": 0,
+            "totalBytes": 854985
+          }
+        },
+        {
+          "lighthouseVersion": "13.6.0",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+          "scores": {
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 96,
+            "seo": 63
+          },
+          "metrics": {
+            "lcpMs": 759.9953,
+            "cls": 0,
+            "fcpMs": 759.9953,
+            "tbtMs": 55.5,
+            "speedIndexMs": 759.9953,
+            "maxPotentialFidMs": 127
+          },
+          "transfer": {
+            "jsBytes": 835079,
+            "jsResourceBytes": 0,
+            "cssBytes": 10473,
+            "cssResourceBytes": 0,
+            "totalBytes": 854987
+          }
+        }
+      ]
+    },
+    {
+      "route": "/starter-kits/professional",
+      "label": "Starter Kit Profissional",
+      "device": "desktop",
+      "environment": "development (next dev; produção retorna HTTP 404 por ADR-W8-002)",
+      "runsCount": 2,
+      "lighthouseVersion": "13.6.0",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "bestPractices": 96,
+        "seo": 63
+      },
+      "metrics": {
+        "lcpMs": 207.7238,
+        "cls": 0,
+        "fcpMs": 207.7238,
+        "tbtMs": 0,
+        "speedIndexMs": 207.7238,
+        "maxPotentialFidMs": 34,
+        "inpNote": "INP de campo não é medido em carregamento frio do Lighthouse; Max Potential FID e TBT registrados como proxies laboratoriais."
+      },
+      "transfer": {
+        "jsTransferBytes": 835079,
+        "jsResourceBytes": 0,
+        "cssTransferBytes": 10473,
+        "cssResourceBytes": 0,
+        "totalTransferBytes": 854829.5
+      },
+      "runs": [
+        {
+          "lighthouseVersion": "13.6.0",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+          "scores": {
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 96,
+            "seo": 63
+          },
+          "metrics": {
+            "lcpMs": 207.4771,
+            "cls": 0,
+            "fcpMs": 207.4771,
+            "tbtMs": 0,
+            "speedIndexMs": 207.4771,
+            "maxPotentialFidMs": 35
+          },
+          "transfer": {
+            "jsBytes": 835079,
+            "jsResourceBytes": 0,
+            "cssBytes": 10473,
+            "cssResourceBytes": 0,
+            "totalBytes": 854830
+          }
+        },
+        {
+          "lighthouseVersion": "13.6.0",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+          "scores": {
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 96,
+            "seo": 63
+          },
+          "metrics": {
+            "lcpMs": 207.97050000000002,
+            "cls": 0,
+            "fcpMs": 207.97050000000002,
+            "tbtMs": 0,
+            "speedIndexMs": 207.97050000000002,
+            "maxPotentialFidMs": 33
+          },
+          "transfer": {
+            "jsBytes": 835079,
+            "jsResourceBytes": 0,
+            "cssBytes": 10473,
+            "cssResourceBytes": 0,
+            "totalBytes": 854829
+          }
+        }
+      ]
+    },
+    {
+      "route": "/starter-kits/professional",
+      "label": "Starter Kit Profissional",
+      "device": "mobile",
+      "environment": "development (next dev; produção retorna HTTP 404 por ADR-W8-002)",
+      "runsCount": 2,
+      "lighthouseVersion": "13.6.0",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "bestPractices": 96,
+        "seo": 63
+      },
+      "metrics": {
+        "lcpMs": 759.26555,
+        "cls": 0,
+        "fcpMs": 759.26555,
+        "tbtMs": 59,
+        "speedIndexMs": 759.26555,
+        "maxPotentialFidMs": 129,
+        "inpNote": "INP de campo não é medido em carregamento frio do Lighthouse; Max Potential FID e TBT registrados como proxies laboratoriais."
+      },
+      "transfer": {
+        "jsTransferBytes": 835079,
+        "jsResourceBytes": 0,
+        "cssTransferBytes": 10473,
+        "cssResourceBytes": 0,
+        "totalTransferBytes": 854829.5
+      },
+      "runs": [
+        {
+          "lighthouseVersion": "13.6.0",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+          "scores": {
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 96,
+            "seo": 63
+          },
+          "metrics": {
+            "lcpMs": 760.7391,
+            "cls": 0,
+            "fcpMs": 760.7391,
+            "tbtMs": 64,
+            "speedIndexMs": 760.7391,
+            "maxPotentialFidMs": 131
+          },
+          "transfer": {
+            "jsBytes": 835079,
+            "jsResourceBytes": 0,
+            "cssBytes": 10473,
+            "cssResourceBytes": 0,
+            "totalBytes": 854831
+          }
+        },
+        {
+          "lighthouseVersion": "13.6.0",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+          "scores": {
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 96,
+            "seo": 63
+          },
+          "metrics": {
+            "lcpMs": 757.7919999999999,
+            "cls": 0,
+            "fcpMs": 757.7919999999999,
+            "tbtMs": 54,
+            "speedIndexMs": 757.7919999999999,
+            "maxPotentialFidMs": 127
+          },
+          "transfer": {
+            "jsBytes": 835079,
+            "jsResourceBytes": 0,
+            "cssBytes": 10473,
+            "cssResourceBytes": 0,
+            "totalBytes": 854828
+          }
+        }
+      ]
+    },
+    {
+      "route": "/starter-kits/local-business",
+      "label": "Starter Kit Negócio Local",
+      "device": "desktop",
+      "environment": "development (next dev; produção retorna HTTP 404 por ADR-W8-002)",
+      "runsCount": 2,
+      "lighthouseVersion": "13.6.0",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "bestPractices": 96,
+        "seo": 63
+      },
+      "metrics": {
+        "lcpMs": 209.3878,
+        "cls": 0,
+        "fcpMs": 209.3878,
+        "tbtMs": 0,
+        "speedIndexMs": 216.69269541241684,
+        "maxPotentialFidMs": 31,
+        "inpNote": "INP de campo não é medido em carregamento frio do Lighthouse; Max Potential FID e TBT registrados como proxies laboratoriais."
+      },
+      "transfer": {
+        "jsTransferBytes": 835079,
+        "jsResourceBytes": 0,
+        "cssTransferBytes": 10473,
+        "cssResourceBytes": 0,
+        "totalTransferBytes": 854865
+      },
+      "runs": [
+        {
+          "lighthouseVersion": "13.6.0",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+          "scores": {
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 96,
+            "seo": 63
+          },
+          "metrics": {
+            "lcpMs": 208.7874,
+            "cls": 0,
+            "fcpMs": 208.7874,
+            "tbtMs": 0,
+            "speedIndexMs": 208.7874,
+            "maxPotentialFidMs": 20
+          },
+          "transfer": {
+            "jsBytes": 835079,
+            "jsResourceBytes": 0,
+            "cssBytes": 10473,
+            "cssResourceBytes": 0,
+            "totalBytes": 854865
+          }
+        },
+        {
+          "lighthouseVersion": "13.6.0",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+          "scores": {
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 96,
+            "seo": 63
+          },
+          "metrics": {
+            "lcpMs": 209.9882,
+            "cls": 0,
+            "fcpMs": 209.9882,
+            "tbtMs": 0,
+            "speedIndexMs": 224.5979908248337,
+            "maxPotentialFidMs": 42
+          },
+          "transfer": {
+            "jsBytes": 835079,
+            "jsResourceBytes": 0,
+            "cssBytes": 10473,
+            "cssResourceBytes": 0,
+            "totalBytes": 854865
+          }
+        }
+      ]
+    },
+    {
+      "route": "/starter-kits/local-business",
+      "label": "Starter Kit Negócio Local",
+      "device": "mobile",
+      "environment": "development (next dev; produção retorna HTTP 404 por ADR-W8-002)",
+      "runsCount": 2,
+      "lighthouseVersion": "13.6.0",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "bestPractices": 96,
+        "seo": 63
+      },
+      "metrics": {
+        "lcpMs": 759.95465,
+        "cls": 0,
+        "fcpMs": 759.95465,
+        "tbtMs": 78,
+        "speedIndexMs": 759.95465,
+        "maxPotentialFidMs": 136.5,
+        "inpNote": "INP de campo não é medido em carregamento frio do Lighthouse; Max Potential FID e TBT registrados como proxies laboratoriais."
+      },
+      "transfer": {
+        "jsTransferBytes": 835079,
+        "jsResourceBytes": 0,
+        "cssTransferBytes": 10473,
+        "cssResourceBytes": 0,
+        "totalTransferBytes": 854865.5
+      },
+      "runs": [
+        {
+          "lighthouseVersion": "13.6.0",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+          "scores": {
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 96,
+            "seo": 63
+          },
+          "metrics": {
+            "lcpMs": 758.0952,
+            "cls": 0,
+            "fcpMs": 758.0952,
+            "tbtMs": 79,
+            "speedIndexMs": 758.0952,
+            "maxPotentialFidMs": 146
+          },
+          "transfer": {
+            "jsBytes": 835079,
+            "jsResourceBytes": 0,
+            "cssBytes": 10473,
+            "cssResourceBytes": 0,
+            "totalBytes": 854866
+          }
+        },
+        {
+          "lighthouseVersion": "13.6.0",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+          "scores": {
+            "performance": 100,
+            "accessibility": 100,
+            "bestPractices": 96,
+            "seo": 63
+          },
+          "metrics": {
+            "lcpMs": 761.8141,
+            "cls": 0,
+            "fcpMs": 761.8141,
+            "tbtMs": 77,
+            "speedIndexMs": 761.8141,
+            "maxPotentialFidMs": 127
+          },
+          "transfer": {
+            "jsBytes": 835079,
+            "jsResourceBytes": 0,
+            "cssBytes": 10473,
+            "cssResourceBytes": 0,
+            "totalBytes": 854865
+          }
+        }
+      ]
+    }
+  ]
+}

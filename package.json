@@ -1,0 +1,47 @@
+{
+  "name": "web-template",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "npm run build:runtime",
+    "build:static": "node scripts/build.mjs static",
+    "build:runtime": "node scripts/build.mjs runtime",
+    "validate:static": "node scripts/validate-static.mjs",
+    "validate:runtime": "node scripts/validate-runtime.mjs",
+    "validate:framework": "node scripts/validate-agent-framework.mjs",
+    "validate:design-system": "node scripts/validate-design-system.mjs",
+    "validate:components": "node scripts/validate-components.mjs",
+    "validate:seo": "node scripts/validate-seo.mjs",
+    "validate:conversion": "node scripts/validate-conversion.mjs",
+    "validate:starter-kits": "node scripts/validate-starter-kits.mjs",
+    "validate:performance": "node scripts/validate-performance.mjs",
+    "validate:accessibility": "node scripts/validate-accessibility.mjs",
+    "validate:security": "node scripts/validate-security.mjs",
+    "test:e2e": "playwright test tests/e2e",
+    "test:e2e:ui": "playwright test --ui",
+    "audit:accessibility": "playwright test tests/accessibility",
+    "audit:lighthouse": "node scripts/audit-lighthouse.mjs",
+    "audit:quality": "node scripts/audit-quality.mjs",
+    "start": "next start",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "next": "16.4.6",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.0",
+    "@playwright/test": "^1.65.0",
+    "@tailwindcss/postcss": "4.3.5",
+    "@types/node": "26.6.6",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "^16.4.6",
+    "tailwindcss": "4.3.5",
+    "typescript": "6.0.3"
+  }
+}

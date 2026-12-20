@@ -1,0 +1,25 @@
+# 05 — RESOURCE SELECTION PLAN (VERDANTIA Piloto A3)
+
+Preenchido conforme a linha **Landing Page Leve (Static / PHP)** de `AI_RESOURCE_SELECTION_MATRIX.md` e após pre-flight real em `AI_CAPABILITY_REGISTRY.md` e `OPERATIONAL_ENVIRONMENT_GUIDE.md`.
+
+- **Projeto / Contexto:** Projeto Independente — Landing Page Leve/Estática (`HTML5 semântico + CSS3 nativo + JS vanilla mínimo + SVG autoral`), isolado em `.ai-workspace/validation/landing-page-a3-pilot/`.
+- **Restrições declaradas:** Não acoplar ao WEB TEMPLATE (`src/*`, Starter Kits, `npm run build:static`, `validate:*` excluídos); zero dependências externas instaladas; zero consumo de créditos pagos (`higgsfield`); zero libs de animação (`gsap`, `motion`, `rive` proibidos); `21st` não autenticada (`401`); `serena` desabilitada; `rg` ausente no PATH; bloqueio de loopback `127.0.0.1` no sandbox Windows exige autorização fora do sandbox caso necessário no QA real.
+
+| Categoria | Classificação | Recurso Real Selecionado | Motivo | Forma de Utilização | Critério de Validação |
+|---|---|---|---|---|---|
+| Arquitetura de aplicação | Essencial | `init-project.md` + `new-landing-page.md` + `briefing-strategy` | Garantir independência do boilerplate, inspeção prévia e planejamento em 7 fases | Estrutura estática independente (`index.html`, `styles.css`, `app.js`, `assets/`) | Zero acoplamento ao `src/` e `package.json` do WEB TEMPLATE |
+| Backend | Desnecessário | N/A | Página comercial estática de apresentação e diagnóstico | N/A | N/A |
+| Banco de dados | Desnecessário | N/A | Sem persistência ou contas no escopo | N/A | N/A |
+| API | Desnecessário | N/A | Formulário em modo demonstrativo local sem envio externo | N/A | N/A |
+| Autenticação e autorização | Desnecessário | N/A | Landing page pública | N/A | N/A |
+| Segurança aplicada | Essencial | Boas práticas estáticas (sem inline scripts inseguros, aviso explícito de formulário demonstrativo sem PII enviada, CSP compatível com estático) | Garantir página segura e transparente sem depender de `validate:security` do boilerplate | Meta/headers seguros, zero vazamento de dados e validação client-side acessível apenas para demonstração | Zero erros de console, zero envio externo acidental |
+| Integrações | Opcional | Canal externo pendente de confirmação no briefing | Briefing não forneceu WhatsApp/e-mail/CRM real | Formulário demonstrativo sinaliza claramente estado fictício/local até aprovação comercial | Testado em navegador sem disparo externo |
+| Direção de Arte / UI | Essencial | `frontend-design` + `design-refinement` + `copywriting` + `accessibility-ux` *(Fallback local sem `21st` e sem `higgsfield`: exploração estrutural local + SVG técnico autoral + CSS)* | Construir estética própria (*Precisão Térmica Editorial*), copy clara sem invenção de prova social e conformidade WCAG 2.2 AA | Docs prévios (`01` a `04`), `thermal-diagram.svg`, CSS modular com foco visível e contraste AA | Inspeção visual real das capturas `320`–`1440px` + revisão crítica Fase 7 |
+| Animações | Opcional | **CSS Nativo** (`transform` / `opacity` + `@media (prefers-reduced-motion: reduce)`) | Restrição explícita de LP leve/estática proíbe `gsap`, `motion` e `rive` | Transições sutis de hover/foco e `<details>` nativo para objeções | Zero layout shift e respeito a `prefers-reduced-motion` |
+| Testes server-side | Desnecessário | N/A | Sem runtime server-side | N/A | N/A |
+| Testes QA / A11y / Perf / SEO | Essencial | `Playwright CLI` (`1.65.0` do host) + `@axe-core/playwright` (`4.14.0` do host) + `seo-engineering` (adaptado para HTML estático) + `quality-assurance` (seção Projetos Independentes) | Validar responsividade real (`320`, `390`, `768`, `1024`, `1440px`), interações, `axe-core` WCAG 2.2 AA e metadata/JSON-LD sem usar `validate:*` do boilerplate | Script isolado `scripts/inspect-pilot.mjs` servindo estático em `127.0.0.1:0` (fora do sandbox se `EACCES`), capturando 2 passagens | 0 overflow horizontal em todos os 5 viewports, 0 erros de console, 0 violações `critical`/`serious` no `axe-core` e aprovação qualitativa |
+| Observabilidade | Desnecessário | N/A | Página estática sem servidor de produção | N/A | N/A |
+
+### Lacunas e Recursos Explicitamente Excluídos
+- **Lacunas do processo/briefing:** dados reais comerciais (CNPJ, CREA, endereço, canal oficial) marcados como pendentes; conflito observado em `frontend-implementation/SKILL.md`, `seo-engineering/SKILL.md` e `performance-engineering/SKILL.md` (ainda acoplados a Next.js/WEB TEMPLATE/Serena), contornado aplicando adaptação estrita para HTML estático independente e registrando a falha para `SPRINT_A3_COMPLETION_REPORT.md` (sem alterar skills/workflows nesta sprint).
+- **Recursos excluídos / indisponíveis:** `21st` (`401`/desconectado -> exploração local), `higgsfield` (`Acesso negado` no sandbox + proibição de créditos -> SVG autoral), `serena` (`disabled: true` -> `Select-String` + `read_file`), `rg` (ausente -> `Select-String`), `gsap`/`motion`/`rive`, `motion-design` e scripts `npm run validate:*` / `build:static` do WEB TEMPLATE.
