@@ -42,8 +42,9 @@ const configuredBaseUrl = process.env.NEXT_PUBLIC_SITE_URL || siteConfig.url;
 const seoPages: SeoPage[] = [
   {
     path: "/",
-    title: siteConfig.siteName,
-    description: "Base para sites institucionais e landing pages.",
+    title: "Aulão Estratégico de Produtos de Entrada",
+    description:
+      "Aprenda a estruturar sua primeira oferta digital de entrada com método enxuto, página clara e foco em validação.",
     indexable: true,
     changeFrequency: "monthly",
     priority: 1,
@@ -58,7 +59,8 @@ export const seoConfig = {
   language: "pt-BR",
   defaultTitle: siteConfig.siteName,
   titleTemplate: `%s | ${siteConfig.siteName}`,
-  defaultDescription: "Base para sites institucionais e landing pages.",
+  defaultDescription:
+    "Aprenda a estruturar sua primeira oferta digital de entrada com método enxuto, página clara e foco em validação.",
   defaultImage: "",
   indexable: true,
   socialProfiles: [] as string[],

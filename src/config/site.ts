@@ -1,10 +1,10 @@
 export const siteConfig = {
-  name: "WEB TEMPLATE",
-  siteName: "WEB TEMPLATE",
+  name: "ROTA ENCAIXE",
+  siteName: "ROTA ENCAIXE",
   url: "",
   locale: "pt-BR",
   publicationProfile: "static" as "static" | "runtime",
-  visualTheme: "clinic" as "clinic" | "editorial" | "technology",
+  visualTheme: "technology" as "clinic" | "editorial" | "technology",
   contact: {
     email: "",
     phone: "",

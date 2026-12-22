@@ -1,46 +1,101 @@
-import { Badge } from "@/components/ui/Badge";
-import { Button } from "@/components/ui/Button";
-import { Container } from "@/components/ui/Container";
-import { Heading } from "@/components/ui/Heading";
-import { Stack } from "@/components/ui/Stack";
-import { Surface } from "@/components/ui/Surface";
-import { Text } from "@/components/ui/Text";
 import type { Metadata } from "next";
+import "@/styles/landing-page.css";
+import { Header } from "@/components/layout/Header";
+import { Footer } from "@/components/layout/Footer";
+import { AnnouncementBar } from "@/components/sections/AnnouncementBar";
+import { LandingHero } from "@/components/sections/LandingHero";
+import { MarqueeBand } from "@/components/sections/MarqueeBand";
+import { ProblemSection } from "@/components/sections/ProblemSection";
+import { StepsSection } from "@/components/sections/StepsSection";
+import { SpecialistSection } from "@/components/sections/SpecialistSection";
+import { SocialProofSection } from "@/components/sections/SocialProofSection";
+import { FAQSection } from "@/components/sections/FAQSection";
+import { FinalCtaSection } from "@/components/sections/FinalCtaSection";
+import { Container } from "@/components/ui/Container";
+import { siteConfig } from "@/config/site";
+import { landingPageContent } from "@/content/landing-page";
 import { createPageMetadata } from "@/lib/seo/metadata";
 
 export const metadata: Metadata = createPageMetadata({
   path: "/",
-  description: "Base modular para sites institucionais e landing pages.",
+  title: "Aulão Estratégico de Produtos de Entrada",
+  description:
+    "Aprenda a estruturar sua primeira oferta digital de entrada com método enxuto, página clara e foco em validação.",
+  keywords: [
+    "produto digital de entrada",
+    "aulão estratégico",
+    "landing page",
+    "oferta enxuta",
+    "validação de produto",
+  ],
 });
 
 export default function HomePage() {
   return (
-    <main className="ds-page-shell">
-      <Container>
-        <Stack gap="lg">
-          <Badge>Fundação visual</Badge>
-          <Stack gap="sm">
-            <Heading level={1}>Uma base que muda de voz sem perder clareza.</Heading>
-            <Text size="lg" muted>
-              Tokens semânticos e componentes pequenos para criar identidades
-              próprias, sem reconstruir a arquitetura a cada cliente.
-            </Text>
-          </Stack>
-          <div className="ds-action-row">
-            <Button>Explorar a base</Button>
-            <Button variant="quiet">Conhecer os princípios</Button>
-          </div>
-          <Surface as="article" tone="raised" className="ds-intro-card">
-            <Stack gap="sm">
-              <Heading level={2}>Sistema adaptativo</Heading>
-              <Text muted>
-                A identidade ativa vive em uma configuração central e altera
-                tipografia, ritmo, superfícies e estados sem duplicar a aplicação.
-              </Text>
-            </Stack>
-          </Surface>
-        </Stack>
-      </Container>
-    </main>
+    <div className="lp-shell">
+      <AnnouncementBar {...landingPageContent.announcement} />
+
+      <Header
+        brand={siteConfig.name}
+        links={landingPageContent.navigation}
+        action={{
+          label: "Reservar lugar",
+          href: "#inscricao",
+          variant: "primary",
+        }}
+      />
+
+      <main>
+        <LandingHero
+          {...landingPageContent.hero}
+          profileOptions={landingPageContent.profileOptions}
+        />
+
+        <MarqueeBand items={landingPageContent.marqueePrimary} tone="accent" />
+
+        <ProblemSection {...landingPageContent.problem} />
+
+        <StepsSection {...landingPageContent.steps} />
+
+        <MarqueeBand
+          items={landingPageContent.marqueeSecondary}
+          tone="subtle"
+          reverse
+        />
+
+        <SpecialistSection {...landingPageContent.specialist} />
+
+        <SocialProofSection {...landingPageContent.socialProof} />
+
+        <div id="faq">
+          <FAQSection
+            title={landingPageContent.faq.title}
+            items={landingPageContent.faq.items}
+          />
+        </div>
+
+        <FinalCtaSection
+          {...landingPageContent.finalCta}
+          profileOptions={landingPageContent.profileOptions}
+          agendaModal={landingPageContent.agendaModal}
+        />
+      </main>
+
+      <Footer
+        brand={siteConfig.name}
+        description={landingPageContent.footer.description}
+        groups={landingPageContent.footer.groups}
+        legal={[
+          { label: "Aviso demonstrativo", href: "#inscricao" },
+          { label: "Dúvidas frequentes", href: "#faq" },
+        ]}
+      />
+
+      <div className="lp-footer-note">
+        <Container>
+          <p>{landingPageContent.footer.legalNotice}</p>
+        </Container>
+      </div>
+    </div>
   );
 }

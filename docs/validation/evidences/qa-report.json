@@ -1,0 +1,107 @@
+{
+  "timestamp": "2026-12-20T19:47:22.459Z",
+  "viewports": [
+    {
+      "name": "320x640",
+      "width": 320,
+      "height": 640,
+      "scrollWidth": 320,
+      "innerWidth": 320,
+      "hasOverflow": false,
+      "h1Count": 1,
+      "svgCount": 2,
+      "brokenImages": 0,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshot": "docs/validation/evidences/landing-320x640.png"
+    },
+    {
+      "name": "375x812",
+      "width": 375,
+      "height": 812,
+      "scrollWidth": 375,
+      "innerWidth": 375,
+      "hasOverflow": false,
+      "h1Count": 1,
+      "svgCount": 2,
+      "brokenImages": 0,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshot": "docs/validation/evidences/landing-375x812.png"
+    },
+    {
+      "name": "390x844",
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "hasOverflow": false,
+      "h1Count": 1,
+      "svgCount": 2,
+      "brokenImages": 0,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshot": "docs/validation/evidences/landing-390x844.png"
+    },
+    {
+      "name": "768x1024",
+      "width": 768,
+      "height": 1024,
+      "scrollWidth": 768,
+      "innerWidth": 768,
+      "hasOverflow": false,
+      "h1Count": 1,
+      "svgCount": 2,
+      "brokenImages": 0,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshot": "docs/validation/evidences/landing-768x1024.png"
+    },
+    {
+      "name": "1024x768",
+      "width": 1024,
+      "height": 768,
+      "scrollWidth": 1024,
+      "innerWidth": 1024,
+      "hasOverflow": false,
+      "h1Count": 1,
+      "svgCount": 2,
+      "brokenImages": 0,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshot": "docs/validation/evidences/landing-1024x768.png"
+    },
+    {
+      "name": "1440x900",
+      "width": 1440,
+      "height": 900,
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "hasOverflow": false,
+      "h1Count": 1,
+      "svgCount": 2,
+      "brokenImages": 0,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "screenshot": "docs/validation/evidences/landing-1440x900.png"
+    }
+  ],
+  "axe": {
+    "violationsCount": 0,
+    "violations": [],
+    "passesCount": 28
+  },
+  "functional": {
+    "formValidationErrorsTriggered": 6,
+    "phoneMaskOutput": "(11) 98765-4321",
+    "phoneMaskValid": true,
+    "formSuccessStateVisible": true,
+    "carouselChangedSlide": true,
+    "carouselFirstAuthor": "Camila Duarte",
+    "carouselSecondAuthor": "Bruno Azevedo",
+    "agendaDisclosureOpened": true,
+    "mobileMenuExpanded": true
+  },
+  "consoleErrors": [],
+  "failedRequests": []
+}

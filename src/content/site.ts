@@ -2,20 +2,22 @@ import type { SiteContent } from "@/content/types";
 
 export const siteContent: SiteContent = {
   identity: {
-    name: "WEB TEMPLATE",
-    description: "Conteúdo local configurável para sites institucionais.",
+    name: "ROTA ENCAIXE",
+    description:
+      "Ambiente demonstrativo de landing page construído sobre a arquitetura real do WEB TEMPLATE.",
   },
   home: {
-    title: "WEB TEMPLATE",
-    description: "Base para sites institucionais e landing pages.",
+    title: "ROTA ENCAIXE — Aulão Estratégico de Produtos de Entrada",
+    description:
+      "Aprenda a estruturar sua primeira oferta digital de entrada com método enxuto, página clara e foco em validação.",
   },
   about: {
     title: "Conteúdo separado da apresentação",
-    description: "Substitua este conteúdo por informações aprovadas do projeto.",
+    description: "Dados estruturados em src/content/landing-page.ts.",
   },
   services: [],
   contact: {
-    title: "Fale com a equipe",
-    description: "Escolha o canal adequado para iniciar uma conversa.",
+    title: "Reserve seu lugar (modo demonstrativo)",
+    description: "Formulários locais sem envio externo.",
   },
 };
